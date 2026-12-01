@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Infinite Experience | Luxury Events, Production & Entertainment in South Africa</title>
+<meta name="description" content="Infinite Experience is a premium event management, production and entertainment company in South Africa. Corporate, private and public events, DJ and artist bookings, sound, stage and lighting hire.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--panel:#15130f;--ink:#f5f1e8;--mute:#a8a195;--gold:#c9a24b;--gold2:#ecd08a;--line:rgba(201,162,75,.28);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 1.02rem/1.7 Jost,"Helvetica Neue",Arial,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Marcellus,"Trajan Pro",Georgia,serif;font-weight:400;line-height:1.12;margin:0}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+section{padding:clamp(4.5rem,10vw,8rem) clamp(1.25rem,6vw,5rem)}
+.wrap{max-width:1100px;margin:0 auto}
+h2{font-size:clamp(2rem,5.5vw,3.4rem);max-width:15ch}
+.lead{color:var(--mute);max-width:60ch;margin:1.2rem 0 0}
+.gold{color:var(--gold2)}
+.btn{display:inline-block;padding:.95rem 1.7rem;border:1px solid var(--gold);font-weight:500;letter-spacing:.06em;font-size:.88rem;transition:background .3s,color .3s}
+.btn.fill{background:var(--gold);color:#000}
+.btn:hover{background:var(--gold2);color:#000;border-color:var(--gold2)}
+/* nav */
+nav{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:calc(.9rem + env(safe-area-inset-top,0px)) clamp(1.25rem,5vw,3rem) .9rem;background:linear-gradient(#000 40%,transparent)}
+.logo{font-family:Marcellus,Georgia,serif;line-height:1.05;letter-spacing:.18em;font-size:.95rem}
+.logo b{display:block;font-weight:400;color:var(--gold);font-size:.7rem;letter-spacing:.34em}
+.links{display:flex;gap:1.6rem;font-size:.86rem}
+.links a{color:var(--mute);transition:color .25s}.links a:hover{color:var(--gold2)}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--ink);padding:.5rem .8rem;font:inherit;cursor:pointer}
+@media(max-width:860px){.burger{display:block}.links{position:fixed;inset:0;background:#000;flex-direction:column;justify-content:center;align-items:center;font-size:1.4rem;gap:1.8rem;transform:translateY(-100%);transition:transform .5s}.links.open{transform:none}.burger{position:relative;z-index:30}}
+/* hero */
+.hero{min-height:100svh;display:grid;align-items:center;position:relative;overflow:hidden;padding-top:7rem;background:radial-gradient(ellipse at 70% 40%,#2a210d 0,#000 62%)}
+.orbit{position:absolute;right:-18vw;top:50%;width:min(95vw,780px);aspect-ratio:1;translate:0 -50%;pointer-events:none}
+.orbit i{position:absolute;inset:0;border-radius:50%;border:1px solid var(--gold);opacity:0;animation:ring 2.4s cubic-bezier(.2,.7,.2,1) forwards,spin 40s linear 2.4s infinite}
+.orbit i:nth-child(1){transform:rotate(-24deg) scaleY(.38)}
+.orbit i:nth-child(2){transform:rotate(30deg) scaleY(.62);border-color:rgba(236,208,138,.45);animation-delay:.35s,2.75s}
+.orbit i:nth-child(3){inset:30%;border-color:rgba(201,162,75,.2);animation-delay:.7s,3.1s}
+.orbit i:nth-child(4){inset:14%;border-style:dashed;border-color:rgba(201,162,75,.18);animation-delay:1s,3.4s}
+@keyframes ring{to{opacity:.85}}
+@keyframes spin{to{rotate:360deg}}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.hero h1{font-size:clamp(2.7rem,9vw,6.6rem);letter-spacing:.01em;max-width:11ch}
+.hero h1 span{display:block;opacity:0;transform:translateY(40px);animation:up 1.3s cubic-bezier(.2,.7,.2,1) forwards}
+.hero h1 span:nth-child(2){animation-delay:.5s;color:var(--gold2)}
+.hero p{opacity:0;animation:up 1.2s .95s forwards}
+.hero .cta{opacity:0;animation:up 1.2s 1.2s forwards;display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2.2rem}
+@keyframes up{to{opacity:1;transform:none}}
+.tag{margin-top:2.4rem;color:var(--mute);font-size:.9rem;opacity:0;animation:up 1.2s 1.5s forwards}
+/* reveals (scroll) */
+.rv{opacity:0;transition:opacity 1s,transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.rv.up{transform:translateY(36px)}.rv.lf{transform:translateX(-48px)}.rv.rt{transform:translateX(48px)}.rv.zm{transform:scale(.94)}
+.rv.in{opacity:1;transform:none}
+/* about */
+.about{background:var(--bg);display:grid;gap:3rem}
+@media(min-width:860px){.about{grid-template-columns:1.1fr 1fr;align-items:center}}
+.pillars{display:grid;gap:0;border-top:1px solid var(--line)}
+.pillars div{padding:1.1rem 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:1rem}
+.pillars b{font-family:Marcellus,serif;font-weight:400;font-size:1.15rem}
+.pillars span{color:var(--mute);font-size:.92rem;text-align:right;max-width:24ch}
+/* services */
+.svc{background:var(--panel)}
+.grid{display:grid;gap:1px;background:var(--line);margin-top:3rem;border:1px solid var(--line)}
+@media(min-width:700px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--panel);padding:2rem 1.7rem;transition:background .4s}
+.card:hover{background:#1d1a13}
+.card h3{font-size:1.35rem;margin-bottom:.6rem}
+.card p{margin:0 0 1rem;color:var(--mute);font-size:.95rem}
+.card ul{margin:0;padding:0;list-style:none;font-size:.88rem}
+.card li{padding:.28rem 0;border-top:1px solid rgba(201,162,75,.12)}
+/* journey */
+.steps{margin:3.2rem 0 0;padding:0;list-style:none;display:grid;gap:2rem;position:relative}
+@media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr);gap:2.6rem 2rem}}
+.steps li{border-top:1px solid var(--gold);padding-top:1.1rem;transition-delay:var(--d)}
+.steps b{font-family:Marcellus,serif;font-weight:400;font-size:1.5rem;color:var(--gold2)}
+.steps h3{font-size:1.3rem;margin:.2rem 0 .5rem}
+.steps p{margin:0;color:var(--mute);font-size:.94rem}
+/* portfolio */
+.port{background:var(--panel)}
+.tiles{display:grid;gap:1rem;margin-top:3rem;grid-template-columns:repeat(2,1fr)}
+@media(min-width:860px){.tiles{grid-template-columns:repeat(3,1fr)}}
+.tile{aspect-ratio:4/5;display:flex;align-items:flex-end;padding:1.2rem;font-family:Marcellus,serif;font-size:1.25rem;border:1px solid var(--line);position:relative;overflow:hidden;background:radial-gradient(circle at var(--x,30%) 20%,var(--c,#3a2c0e),#000 70%);transition:transform .6s,border-color .4s}
+.tile:hover{transform:translateY(-6px);border-color:var(--gold)}
+.tile small{position:absolute;top:1rem;left:1.2rem;font:300 .75rem Jost,sans-serif;color:var(--mute)}
+.event{margin-top:2.4rem;border:1px solid var(--gold);padding:1.8rem;display:grid;gap:1rem}
+@media(min-width:760px){.event{grid-template-columns:1fr auto;align-items:center}}
+.event h3{font-size:1.6rem}.event p{margin:.3rem 0 0;color:var(--mute)}
+/* duo */
+.duo{display:grid;gap:1px;background:var(--line);margin-top:3rem}
+@media(min-width:860px){.duo{grid-template-columns:1fr 1fr}}
+.duo>div{background:var(--bg);padding:2.4rem 2rem}
+.duo h3{font-size:1.8rem;margin-bottom:.8rem}
+.duo ul{columns:2;padding:0;margin:1.3rem 0 0;list-style:none;font-size:.92rem;color:var(--mute)}
+.duo li{padding:.3rem 0;break-inside:avoid}
+/* form */
+.enq{background:var(--panel)}
+form{display:grid;gap:1.2rem;margin-top:3rem}
+@media(min-width:760px){form{grid-template-columns:1fr 1fr}.full{grid-column:1/-1}}
+label{display:grid;gap:.4rem;font-size:.86rem;color:var(--mute)}
+input,select,textarea{background:#000;border:1px solid var(--line);color:var(--ink);padding:.85rem .9rem;font:inherit;border-radius:0;width:100%}
+input:focus,select:focus,textarea:focus{border-color:var(--gold);outline:none}
+fieldset{border:1px solid var(--line);padding:1rem;margin:0}
+legend{font-size:.86rem;color:var(--mute);padding:0 .4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem}
+.chips label{display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);padding:.45rem .8rem;color:var(--ink);cursor:pointer;transition:background .25s}
+.chips label:has(input:checked){background:var(--gold);color:#000;border-color:var(--gold)}
+.chips input{width:auto;position:absolute;opacity:0;pointer-events:none}
+.chips label:has(input:focus-visible){outline:2px solid var(--gold2)}
+#msg{color:var(--gold2);min-height:1.4em;margin:0}
+/* contact */
+.contact{text-align:center}
+.contact h2{margin:0 auto}
+.big{font-family:Marcellus,serif;font-size:clamp(1.5rem,5vw,2.6rem);display:block;margin-top:1.6rem;overflow-wrap:anywhere}
+.big:hover{color:var(--gold2)}
+.socials{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem;margin-top:2.4rem}
+.socials a{border:1px solid var(--line);padding:.55rem 1.1rem;font-size:.86rem;color:var(--mute);transition:all .3s}
+.socials a:hover{border-color:var(--gold);color:var(--gold2)}
+footer{padding:2.5rem 1.25rem calc(2.5rem + env(safe-area-inset-bottom,0px));text-align:center;color:var(--mute);font-size:.85rem;border-top:1px solid var(--line)}
+footer p{margin:.3rem 0}
+.wa{position:fixed;right:1.1rem;bottom:calc(1.1rem + env(safe-area-inset-bottom,0px));z-index:15;background:var(--gold);color:#000;padding:.85rem 1.3rem;font-weight:500;font-size:.88rem;box-shadow:0 8px 30px rgba(0,0,0,.6);transition:background .3s}
+.wa:hover{background:var(--gold2)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.hero h1 span,.hero p,.hero .cta,.tag,.orbit i{opacity:1!important;transform:none}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="#home" aria-label="Infinite Experience home">INFINITE<b>EXPERIENCE</b></a>
+  <button class="burger" id="bg" aria-expanded="false" aria-controls="lk">Menu</button>
+  <div class="links" id="lk">
+    <a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#entertainment">Artists</a><a href="#production">Production</a><a href="#enquire">Book</a><a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="orbit" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <h1><span>MORE THAN AN EVENT.</span><span>IT’S AN INFINITE EXPERIENCE.</span></h1>
+    <p class="lead" style="max-width:52ch">We create extraordinary events, unforgettable experiences and memories that last a lifetime. From intimate gatherings to grand celebrations, we turn your vision into reality.</p>
+    <div class="cta"><a class="btn fill" href="#enquire">BOOK YOUR EXPERIENCE</a><a class="btn" href="#services">EXPLORE OUR SERVICES</a></div>
+    <div class="tag">Creating memories beyond the moment.</div>
+  </div>
+</header>
+
+<section class="about" id="about">
+  <div class="rv lf">
+    <h2>We are not event organisers. We are experience creators.</h2>
+    <p class="lead">Infinite Experience is an upmarket event and entertainment company bringing people together through music, entertainment, lifestyle and creativity. Every event gets its own identity, atmosphere and story.</p>
+    <p class="lead">Our vision is to become one of South Africa’s leading event and entertainment brands, across entertainment, lifestyle, corporate events and hospitality.</p>
+  </div>
+  <div class="pillars rv rt">
+    <div><b>Excellence</b><span>Care in every detail</span></div>
+    <div><b>Creativity</b><span>Every event is a new canvas</span></div>
+    <div><b>Professionalism</b><span>Planning, discipline, reliability</span></div>
+    <div><b>Luxury</b><span>Quality, atmosphere, service</span></div>
+    <div><b>Innovation</b><span>New concepts and trends</span></div>
+    <div><b>Passion</b><span>Music, people, ideas brought to life</span></div>
+  </div>
+</section>
+
+<section class="svc" id="services">
+  <div class="wrap">
+    <h2 class="rv up">One company for every part of your event.</h2>
+    <p class="lead rv up">From the first idea to the final moment, we plan, produce, furnish and entertain.</p>
+    <div class="grid" id="sg"></div>
+  </div>
+</section>
+
+<section id="journey">
+  <div class="wrap">
+    <h2 class="rv zm">The Infinite Experience journey</h2>
+    <p class="lead rv zm">Six stages take your event from idea to a memory that outlasts the night.</p>
+    <ol class="steps" id="st"></ol>
+  </div>
+</section>
+
+<section class="port" id="portfolio">
+  <div class="wrap">
+    <h2 class="rv up">Our events</h2>
+    <p class="lead rv up">A look at the experiences we create. Event photography and video are added here as each event is delivered.</p>
+    <div class="tiles" id="tl"></div>
+    <div class="event rv zm">
+      <div><h3>The 1st Annual All Black Experience</h3><p>1 January 2027 · William O’Connor Drive, Margate · Enquiries 060 958 0617 or 083 868 1832</p></div>
+      <a class="btn fill" href="#enquire">ENQUIRE</a>
+    </div>
+  </div>
+</section>
+
+<section id="entertainment">
+  <div class="wrap">
+    <h2 class="rv lf">Artists, DJs and entertainment.</h2>
+    <div class="duo">
+      <div class="rv lf" id="entertainment-card">
+        <h3>Book the talent</h3>
+        <p class="lead" style="margin-top:0">We connect you with performers who fit your guests and your atmosphere, and we manage the booking from enquiry to stage time.</p>
+        <ul><li>DJs</li><li>Music artists</li><li>Live performers</li><li>MCs and hosts</li><li>Comedians</li><li>Musicians</li><li>Celebrity appearances</li><li>Artist management</li></ul>
+      </div>
+      <div class="rv rt" id="production">
+        <h3>Equipment and production</h3>
+        <p class="lead" style="margin-top:0">We turn any venue into an event space, and supply the furniture and infrastructure to dress it.</p>
+        <ul><li>Sound systems</li><li>DJ equipment</li><li>Stage design and build</li><li>Stage and LED lighting</li><li>Visual production</li><li>VIP and lounge furniture</li><li>Tables and chairs</li><li>Red carpet setups</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="enq" id="enquire">
+  <div class="wrap">
+    <h2 class="rv up">Tell us about your event.</h2>
+    <p class="lead rv up">Fill in what you know. Sending opens WhatsApp with your details ready, so we can reply quickly.</p>
+    <form id="f" class="rv up">
+      <label>Full name<input name="Full name" required autocomplete="name"></label>
+      <label>Company name (optional)<input name="Company" autocomplete="organization"></label>
+      <label>Contact number<input name="Contact number" type="tel" required autocomplete="tel"></label>
+      <label>Email address<input name="Email" type="email" autocomplete="email"></label>
+      <label>Type of event<select name="Event type" required><option value="">Choose one</option></select></label>
+      <label>Event date<input name="Event date" type="date"></label>
+      <label>Event location<input name="Location"></label>
+      <label>Estimated number of guests<input name="Guests" type="number" min="1" inputmode="numeric"></label>
+      <label class="full">Budget range<select name="Budget"><option value="">Choose one</option><option>Under R10,000</option><option>R10,000 to R30,000</option><option>R30,000 to R100,000</option><option>Over R100,000</option><option>Not sure yet</option></select></label>
+      <fieldset class="full"><legend>Services required</legend><div class="chips" id="ch"></div></fieldset>
+      <label class="full">Additional information<textarea name="Notes" rows="4"></textarea></label>
+      <div class="full"><button class="btn fill" type="submit" style="cursor:pointer;font-family:inherit">SEND ENQUIRY</button></div>
+      <p class="full" id="msg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="rv zm">Let’s create something unforgettable.</h2>
+  <p class="lead rv zm" style="margin-inline:auto">Sthembiso Mlungwane, Founder and Director</p>
+  <a class="big rv up" href="tel:+27838681832">083 868 1832</a>
+  <a class="big rv up" href="mailto:inspiretainment@gmail.com">inspiretainment@gmail.com</a>
+  <p class="lead rv up" style="margin-inline:auto">Durban, KwaZulu-Natal. Serving clients across South Africa.</p>
+  <div class="socials rv up"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a><a href="#">YouTube</a><a href="https://wa.me/27838681832">WhatsApp Business</a></div>
+</section>
+
+<footer>
+  <p><span class="gold">Infinite Experience</span>. Creating memories beyond the moment.</p>
+  <p>Your event. Our experience. Infinite memories.</p>
+</footer>
+
+<a class="wa" href="https://wa.me/27838681832?text=Hi%20Infinite%20Experience%2C%20I%27d%20like%20to%20enquire%20about%20an%20event." target="_blank" rel="noopener">WhatsApp us</a>
+
+<script>
+const S=[
+["Event planning and management","We plan, coordinate and run your event from beginning to end.",["Concept and theme development","Venue sourcing","Logistics and budget planning","Staffing and supplier coordination"]],
+["Event production","Sound, light and staging that transform any venue.",["Sound systems and DJ equipment","Stage design and construction","Stage, LED and ambient lighting","Setup and breakdown"]],
+["Furniture and infrastructure hire","Furniture and structures for every kind of event.",["VIP and lounge furniture","Tables, chairs, cocktail tables","Outdoor furniture and structures","Red carpet setups"]],
+["Artists, DJs and bookings","Exceptional talent, sourced and managed for you.",["DJs, artists and live performers","MCs, hosts and comedians","Artist liaison and management","Programme coordination"]],
+["Event consulting","Advice for individuals, businesses and promoters.",["Strategy and concept development","Budget and venue consultation","Marketing and sponsorship guidance","Feasibility and operations planning"]],
+["Lifestyle and luxury experiences","For clients who want something beyond an ordinary event.",["Luxury sunset experiences","Exclusive VIP gatherings","Beach and rooftop events","Exclusive dining experiences"]],
+["Corporate events","Professional solutions for brands and organisations.",["Year-end functions and gala dinners","Product launches and brand activations","Conferences and award ceremonies","Team-building experiences"]],
+["Private events","Personal celebrations, handled with care.",["Birthdays and weddings","Engagements and anniversaries","Graduations and baby showers","Private dinners and family celebrations"]],
+["Public events and festivals","Events that bring people together through music and lifestyle.",["Music festivals and day parties","Deep house, Afro-house, R&B, hip-hop and jazz","Beach events and concerts","Themed parties and lifestyle festivals"]]];
+sg.innerHTML=S.map((s,i)=>`<div class="card rv ${i%3==0?'lf':i%3==1?'up':'rt'}"><h3>${s[0]}</h3><p>${s[1]}</p><ul>${s[2].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+const J=[["Discover","We understand your vision, audience and budget."],["Create","We develop a concept and theme tailored to you."],["Plan","Suppliers, entertainment, logistics and production, organised."],["Execute","Our team brings the vision to life with precision."],["Experience","You enjoy the moment while we handle what’s behind it."],["Remember","We create experiences that live beyond the event."]];
+st.innerHTML=J.map((j,i)=>`<li class="rv up" style="--d:${(i%3)*.15}s"><b>0${i+1}</b><h3>${j[0]}</h3><p>${j[1]}</p></li>`).join('');
+const P=[["Lifestyle","#4a3410","25%"],["Corporate","#2c2a22","70%"],["Private","#3d2c14","40%"],["Festivals","#4a2f0a","75%"],["Music and entertainment","#33290f","30%"],["Luxury experiences","#47381a","60%"]];
+tl.innerHTML=P.map((p,i)=>`<div class="tile rv zm" style="--c:${p[1]};--x:${p[2]};transition-delay:${(i%3)*.12}s"><small>Photos coming soon</small>${p[0]}</div>`).join('');
+const T=["Private event","Corporate event","Birthday","Wedding","Music event","Festival","Brand activation","Artist booking","Equipment hire","Event consulting","Other"];
+document.querySelector('[name="Event type"]').insertAdjacentHTML('beforeend',T.map(t=>`<option>${t}</option>`).join(''));
+ch.innerHTML=["Event planning","Production","Furniture hire","Artists and DJs","Consulting","Sound and lighting"].map(s=>`<label><input type="checkbox" name="svc" value="${s}">${s}</label>`).join('');
+f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f);let t='New enquiry for Infinite Experience%0A';
+for(const [k,v] of d){if(k==='svc'||!v)continue;t+=encodeURIComponent(k+': '+v)+'%0A'}
+const sv=d.getAll('svc');if(sv.length)t+=encodeURIComponent('Services: '+sv.join(', '))+'%0A';
+const a=document.createElement('a');a.href='https://wa.me/27838681832?text='+t;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+msg.textContent='Opening WhatsApp with your enquiry. Press send there to finish.'});
+bg.onclick=()=>{const o=lk.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.textContent=o?'Close':'Menu'};
+lk.querySelectorAll('a').forEach(a=>a.onclick=()=>{lk.classList.remove('open');bg.textContent='Menu';bg.setAttribute('aria-expanded',false)});
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
